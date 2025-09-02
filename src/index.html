@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-[#f35b04] min-h-screen min-w-screen text-white flex items-center justify-center">
+    <div class="container bg-[#e5e5e5] text-gray-800 min-w-[300px] w-[90vw] sm:w-[30vw] h-auto p-4 rounded-2xl shadow-2xl flex flex-col items-center justify-center">
+        <h1 class="font-bold text-xl text-gray-800">To-Do-List</h1>
+        <div class="input-container w-full border border-red-600 p-2 rounded-lg outline-0 flex items-center justify-between mt-4 mb-4">
+            <input type="text" id="todo-input" placeholder="Enter a new task" class="w-[70%] outline-0 text-gray-800 p-2 "/>
+            <button id="add-task-btn" class="w-24 bg-[#e63946] text-white p-1 rounded-xl">Add Task</button>
+            </div>
+            <ul id="todo-list" class="w-full list-decimal pl-2 space-y-2">
+                <!-- Tasks will be added here dynamically -->
+            </ul>
+    </div>
+    <script src="todo.js"></script>
+</body>
+</html>
